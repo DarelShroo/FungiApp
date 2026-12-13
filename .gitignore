@@ -13,3 +13,5 @@
 .externalNativeBuild
 .cxx
 local.properties
+# Secrets / local data (never commit)
+app/google-services.json
